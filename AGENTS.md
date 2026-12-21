@@ -16,9 +16,8 @@ npm install @particle-academy/fancy-i18n
 
 ## Find it on the Fancy MCP server
 
-Not listed on the Fancy MCP catalog server
-(`https://ui.particle.academy/mcp`, MCP id `fancy-ui`) yet; it appears there
-once it is. Look for it later with `search-components`.
+Listed on the Fancy MCP catalog server (`https://ui.particle.academy/mcp`,
+MCP id `fancy-ui`). Find it with `search-components`.
 
 ## API essentials
 
